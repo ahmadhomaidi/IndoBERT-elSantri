@@ -48,7 +48,7 @@ figures/id, figures/en       Figures 1–7 at 300 dpi
 ## Setup
 
 ```bash
-git clone <REPO_URL> && cd IndoBERT-el-Santri
+git clone <REPO_URL> && cd IndoBERT-elSantri
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
