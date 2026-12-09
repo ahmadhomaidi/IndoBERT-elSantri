@@ -1,0 +1,139 @@
+{
+ "topic_by_label": {
+  "negative": {
+   "Login & akun": 26,
+   "Pendaftaran & aktivasi": 13,
+   "Nomor HP & data santri": 10,
+   "Pembayaran & tagihan": 17,
+   "Kinerja & pembaruan": 18,
+   "Layanan admin": 11,
+   "any": 56
+  },
+  "neutral": {
+   "Login & akun": 18,
+   "Pendaftaran & aktivasi": 16,
+   "Nomor HP & data santri": 13,
+   "Pembayaran & tagihan": 15,
+   "Kinerja & pembaruan": 0,
+   "Layanan admin": 6,
+   "any": 47
+  },
+  "positive": {
+   "Login & akun": 3,
+   "Pendaftaran & aktivasi": 3,
+   "Nomor HP & data santri": 3,
+   "Pembayaran & tagihan": 43,
+   "Kinerja & pembaruan": 5,
+   "Layanan admin": 15,
+   "any": 63
+  }
+ },
+ "year": {
+  "negative": {
+   "2021": 18,
+   "2022": 17,
+   "2023": 13,
+   "2024": 10,
+   "2025": 13,
+   "2026": 0
+  },
+  "neutral": {
+   "2021": 36,
+   "2022": 6,
+   "2023": 6,
+   "2024": 3,
+   "2025": 15,
+   "2026": 3
+  },
+  "positive": {
+   "2021": 57,
+   "2022": 76,
+   "2023": 50,
+   "2024": 20,
+   "2025": 70,
+   "2026": 30
+  }
+ },
+ "version": {
+  "negative": {
+   "1.1": 6,
+   "1.2": 11,
+   "1.3": 18,
+   "1.4": 11,
+   "2.0": 3,
+   "2.1": 5,
+   "2.2": 2,
+   "2.3": 1,
+   "2.4": 0,
+   "tidak tercatat": 14
+  },
+  "neutral": {
+   "1.1": 19,
+   "1.2": 16,
+   "1.3": 6,
+   "1.4": 5,
+   "2.0": 4,
+   "2.1": 4,
+   "2.2": 1,
+   "2.3": 2,
+   "2.4": 0,
+   "tidak tercatat": 12
+  },
+  "positive": {
+   "1.1": 12,
+   "1.2": 66,
+   "1.3": 66,
+   "1.4": 37,
+   "2.0": 14,
+   "2.1": 22,
+   "2.2": 6,
+   "2.3": 26,
+   "2.4": 3,
+   "tidak tercatat": 51
+  }
+ },
+ "n_neg": 71,
+ "neg_topic_share": {
+  "Login & akun": 0.36619718309859156,
+  "Pendaftaran & aktivasi": 0.18309859154929578,
+  "Nomor HP & data santri": 0.14084507042253522,
+  "Pembayaran & tagihan": 0.23943661971830985,
+  "Kinerja & pembaruan": 0.2535211267605634,
+  "Layanan admin": 0.15492957746478872
+ },
+ "neg_star": {
+  "1": 28,
+  "2": 5,
+  "3": 12,
+  "4": 13,
+  "5": 13
+ },
+ "star_by_label": {
+  "negative": {
+   "1": 28,
+   "2": 5,
+   "3": 12,
+   "4": 13,
+   "5": 13
+  },
+  "neutral": {
+   "1": 9,
+   "2": 7,
+   "3": 13,
+   "4": 3,
+   "5": 37
+  },
+  "positive": {
+   "1": 5,
+   "2": 1,
+   "3": 6,
+   "4": 14,
+   "5": 277
+  }
+ },
+ "len_by_label": {
+  "negative": 14.0,
+  "neutral": 11.0,
+  "positive": 4.0
+ }
+}

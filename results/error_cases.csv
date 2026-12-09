@@ -1,0 +1,49 @@
+review_id,category,star,text,label_gold,pred_ft,pred_svm,pred_zeroshot
+R021,ft_wrong,3,Sudah coba login dengan nomer yang terdaftar tapi belum bisa masuk.. mohon solusinya..,neutral,negative,negative,neutral
+R025,ft_wrong,3,Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?,neutral,negative,negative,negative
+R031,ft_wrong,5,Blom nyobak siihh tapi udah ngasih bintang 5,neutral,negative,positive,positive
+R035,ft_wrong,3,Masih belum memanfaatkan sebagaimana fungsi nya,neutral,negative,neutral,neutral
+R040,ft_wrong,2,"Sudah log in pake nomer yg terdaftar tapi gak bisa, sudah dicoba lupa password masih saja gk bisa,itu gimana mohon penjelasannya?? terimakasih",negative,neutral,negative,neutral
+R046,ft_right_others_wrong,1,Assalamualaikum admin. Log in nya sush msh gk bisa². Biasanya ad dftar dlu gtu. Untuk data awal daftar baiknya dikeluarkan bkan dgn nomor. Tp ckup nma dan no induk santri. Karena nomor kdg jg suka ganti. Kita jg lupa nmer mana yg sudh d daftarkan. Trus jg apalagi ada password maksudnya password itu apa? Sedangkan kita belum pernah daftar di aplikasi ini. Lalu alangkah baiknya ada pertanyaan apakah yg mondok 1 anak. 2 anak. 3 anak. Dan seterusnya. Jd data yg masuk bukan hanya 1 anak saja.,negative,negative,neutral,neutral
+R048,ft_wrong,1,Bagus nma kurang bagus,positive,negative,positive,negative
+R063,ft_wrong,5,Simantap,neutral,positive,positive,positive
+R064,ft_wrong,1,Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih,negative,neutral,neutral,negative
+R075,ft_wrong,2,"Assalamualaikum maaf sya mau nanya ko sya udh berapa kli coba untuk login dgn menggunakan lupa password tp no verifikasi nya ga muncul pdahal no yg sya daftarin sma dgn nomer yg sya pke? Mohon bantuan nya, terimakasih 🙏",negative,neutral,negative,neutral
+R091,ft_wrong,5,Assalamua'alaikum.... Mohon maaf knp setelah masukkan pasword n nomer hp gk bisa... Misalkan menghubungi nomer asrama brp nomernya... Mohon penjelasannya... Terimakasihh Wassalamm,neutral,negative,negative,neutral
+R098,ft_wrong,1,Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid,neutral,positive,positive,positive
+R112,ft_right_others_wrong,4,Kadang gagal login meski pw dan user sdh benar,negative,negative,positive,neutral
+R128,ft_wrong,1,Lemut,negative,positive,positive,negative
+R142,ft_wrong,5,Bismillahorang tua santri pusat,neutral,positive,positive,neutral
+R150,ft_wrong,1,Layanan,neutral,positive,positive,positive
+R179,ft_wrong,3,Saya sangat bersyukur dengan adanya aplikasi ini... Namun kesiapan SDM dalam mengelola aplikasi ini kayak nya kurang siap... Harusnya dengan kecanggihan teknologi semua ada di ujung jari.... Semoga simantap tidak jadi si lemot Krn mau bayar harus nunggu...,positive,negative,negative,positive
+R193,ft_right_others_wrong,3,"Sangat memudahkan sekali, jazaa kumullah khairon. Namun ketika kami mau bayar kadang server seeing error, di mohon kepada team it untuk segera me-refresh terkait kendala error ini. Dan apabila tidak bisa mentransfer cari pintu alternatif yg bisa memudahkan tanggungan pembayaran utap ini.",positive,positive,negative,neutral
+R210,ft_wrong,4,Assalamualaikum ya ustadz/ustadzah mohon maaf ya bagimana cara mendaftnya say saya agak sulit padahal sudah menggunakan nomer hp yamg tertera di ponpes,negative,neutral,neutral,neutral
+R211,ft_wrong,1,si mantap yang tak mantap,negative,positive,positive,negative
+R223,ft_wrong,2,Oopppps,neutral,positive,positive,positive
+R230,ft_wrong,2,Simantap saya hilang terhrnti jadi gk bisa di buka bagaimana solusinya ustazd bagaimana bisa kmi melihat uang tanggungan sedangkan proses prmbayaran hanya bisa melalui simantap pke VA,neutral,negative,neutral,negative
+R266,ft_wrong,3,"Ada yg bisa bantu saya tidak ya, saya sudah bayar lunas utap pas pembayaran gelombang pertama tapi malah di apl simantap itu di beri tau bahwasanya saya belum bayar sama sekali, tolong kepada siapapun bantu saya🙏, bukti pembayaran utap sudah hilang karna sudah lama",negative,neutral,neutral,neutral
+R273,ft_wrong,1,Ini aplikasi segerah d perbaiki,negative,neutral,negative,neutral
+R280,ft_wrong,3,"Kayak apa bukax ini,kok simantap berubah lgi",negative,neutral,neutral,negative
+R285,ft_wrong,1,Kok gak bisa di dolowd,neutral,negative,negative,negative
+R287,ft_wrong,5,Di lebih baguskan lagi,neutral,positive,positive,positive
+R288,ft_wrong,1,Pulihkan,negative,positive,positive,positive
+R291,ft_wrong,5,"Sangat membantu saya dalam pembayaran biaya putra saya di pondok, jadi tidak membebani santri dalam urusan pembayaran, tapi sayangnya kok sering update,,, saya harus menghapus beberapa aplikasi lain dulu... Kalo bisa jangan sering update terus ustadz... 🙏🙏🙏",negative,positive,negative,negative
+R302,ft_wrong,5,Profesional,neutral,positive,positive,positive
+R318,ft_right_others_wrong,5,Mhon maaf sebelumnya Sy sangat mendukung sekali dengan aplikasi ini Cuman ada keluhan sedikit Tentang pembayaran utap sudah lunas Tapi msh muncul ada tunggakan Sekali lagi mohon maaf 🙏🙏🙏,negative,negative,positive,neutral
+R330,ft_wrong,5,bismillah,neutral,positive,positive,positive
+R332,ft_wrong,5,Alhamdulillah,neutral,positive,positive,positive
+R334,ft_wrong,4,masih perlu perbaikan,negative,positive,negative,neutral
+R336,ft_wrong,5,Barokallah...,neutral,positive,positive,negative
+R340,ft_right_others_wrong,5,mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?,neutral,neutral,negative,negative
+R342,ft_wrong,5,masih banyak yang perlu d benahi,positive,negative,negative,neutral
+R347,ft_wrong,5,ok,neutral,positive,positive,positive
+R354,ft_wrong,5,berkah,neutral,positive,positive,positive
+R355,ft_wrong,5,Aplikasinya kok pembayaran cicil tidak ada ust... itu sangat membantu untuk mencicil terutama pembayaran utap,neutral,negative,positive,positive
+R360,ft_wrong,5,"Hasil Update 1 september Sudah bisa cek saldo, skedar saran agar dapat mnsmbah Pilihan TopUp Bank lain selain BCA & BNI, Mengingat kami keduamya tidak punya. mohpn maaf dan terimakasih",positive,neutral,negative,neutral
+R365,ft_wrong,3,Knp barusan mau masuk ke elsantri habis install keluar tulisan masukkan pin anda ya min? sy tulis lupa pin ganti pin baru..keluar kesalahan input gak bisa masuk ke elsantrinya ..knp ya min,neutral,negative,negative,negative
+R412,ft_wrong,1,"tolong untuk top up el santri untuk bank jatim dan bank bri di adakan,,, kmi ksulitn untuk top up",positive,neutral,positive,neutral
+R418,ft_wrong,5,sangat memuaskan bagi para wali santri agar bisa melihat rekam jejak pengeluaran dan tanggungan para anak didiknya,neutral,positive,positive,positive
+R421,ft_wrong,3,"saya walisantri baru tahun 2026 - 2027. anak saya ada di asrama Ma'hadul Qur'an / Asrama putra. saat saya penyerahan santri dg ketua kamar, ketua kamar memberi tahu saya kalau kartu santri tidak bisa di pakai buat kebutuhan sehari hari seperti makan dan jajan di area asrama Tahfiz. info yg sy dapatkan kartu santri hanya bisa di pakai di asrama pusat. yg mau saya tanyakan. apakah kartu santri bisa di pakai TARIK TUNAI di kantornya? kalau bisa apa nama kantornya? mohon infonya",neutral,negative,neutral,neutral
+R431,ft_right_others_wrong,5,sangat membantu. tapi tolong jangan terlalu besar kapasitas Memorinya . karena sebagian hp tidak kuat,positive,positive,negative,negative
+R437,ft_wrong,2,knp saat saya sdh bayar tpi di aplkasi blm bayar spp padahal sudah bayar,neutral,negative,negative,neutral
+R441,ft_wrong,5,GK tau mau ngasih alasan apalagi karena apk bgs bngt,positive,negative,negative,negative

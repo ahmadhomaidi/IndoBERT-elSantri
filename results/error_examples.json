@@ -1,0 +1,164 @@
+[
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "Assalamualaikum admin. Log in nya sush msh gk bisa². Biasanya ad dftar dlu gtu. Untuk data awal daftar baiknya dikeluarkan bkan dgn nomor. Tp ckup nma dan no induk santri. Karena nomor kdg jg suka ganti. Kita jg lupa nmer mana yg sudh d daftarkan. Trus jg apalagi ada password maksudnya password itu apa? Sedangkan kita belum pernah daftar di aplikasi ini. Lalu alangkah baiknya ada pertanyaan apakah yg mondok 1 anak. 2 anak. 3 anak. Dan seterusnya. Jd data yg masuk bukan hanya 1 anak saja.",
+  "star": 1,
+  "gold": "negative",
+  "ft": "negative",
+  "svm": "neutral",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "Kadang gagal login meski pw dan user sdh benar",
+  "star": 4,
+  "gold": "negative",
+  "ft": "negative",
+  "svm": "positive",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "Sangat memudahkan sekali, jazaa kumullah khairon. Namun ketika kami mau bayar kadang server seeing error, di mohon kepada team it untuk segera me-refresh terkait kendala error ini. Dan apabila tidak bisa mentransfer cari pintu alternatif yg bisa memudahkan tanggungan pembayaran utap ini.",
+  "star": 3,
+  "gold": "positive",
+  "ft": "positive",
+  "svm": "negative",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "Mhon maaf sebelumnya Sy sangat mendukung sekali dengan aplikasi ini Cuman ada keluhan sedikit Tentang pembayaran utap sudah lunas Tapi msh muncul ada tunggakan Sekali lagi mohon maaf 🙏🙏🙏",
+  "star": 5,
+  "gold": "negative",
+  "ft": "negative",
+  "svm": "positive",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "mau bertanya ust.. ko mau bayar utap dsni gak bisa y di pencet?",
+  "star": 5,
+  "gold": "neutral",
+  "ft": "neutral",
+  "svm": "negative",
+  "zs": "negative"
+ },
+ {
+  "cat": "ft_benar_lain_salah",
+  "text": "sangat membantu. tapi tolong jangan terlalu besar kapasitas Memorinya . karena sebagian hp tidak kuat",
+  "star": 5,
+  "gold": "positive",
+  "ft": "positive",
+  "svm": "negative",
+  "zs": "negative"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Sudah coba login dengan nomer yang terdaftar tapi belum bisa masuk.. mohon solusinya..",
+  "star": 3,
+  "gold": "neutral",
+  "ft": "negative",
+  "svm": "negative",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Mohon maap saya duabersaudara tpi kok yg muncul hanya punya adek yah?",
+  "star": 3,
+  "gold": "neutral",
+  "ft": "negative",
+  "svm": "negative",
+  "zs": "negative"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Blom nyobak siihh tapi udah ngasih bintang 5",
+  "star": 5,
+  "gold": "neutral",
+  "ft": "negative",
+  "svm": "positive",
+  "zs": "positive"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Masih belum memanfaatkan sebagaimana fungsi nya",
+  "star": 3,
+  "gold": "neutral",
+  "ft": "negative",
+  "svm": "neutral",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Sudah log in pake nomer yg terdaftar tapi gak bisa, sudah dicoba lupa password masih saja gk bisa,itu gimana mohon penjelasannya?? terimakasih",
+  "star": 2,
+  "gold": "negative",
+  "ft": "neutral",
+  "svm": "negative",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Bagus nma kurang bagus",
+  "star": 1,
+  "gold": "positive",
+  "ft": "negative",
+  "svm": "positive",
+  "zs": "negative"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Simantap",
+  "star": 5,
+  "gold": "neutral",
+  "ft": "positive",
+  "svm": "positive",
+  "zs": "positive"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Daftarx masih susah mohon d kembangkan lagi dan mohon info untuk wali santri karna ngak semua wali santri bisa daftarnya !! Makasih",
+  "star": 1,
+  "gold": "negative",
+  "ft": "neutral",
+  "svm": "neutral",
+  "zs": "negative"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Assalamualaikum maaf sya mau nanya ko sya udh berapa kli coba untuk login dgn menggunakan lupa password tp no verifikasi nya ga muncul pdahal no yg sya daftarin sma dgn nomer yg sya pke? Mohon bantuan nya, terimakasih 🙏",
+  "star": 2,
+  "gold": "negative",
+  "ft": "neutral",
+  "svm": "negative",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Assalamua'alaikum.... Mohon maaf knp setelah masukkan pasword n nomer hp gk bisa... Misalkan menghubungi nomer asrama brp nomernya... Mohon penjelasannya... Terimakasihh Wassalamm",
+  "star": 5,
+  "gold": "neutral",
+  "ft": "negative",
+  "svm": "negative",
+  "zs": "neutral"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Mohon adakan sosialisasi kepada masyarakat terkait penggunaan apk ini. Karena banyak dari masyarakat yang tidak paham cara penggunaannya. Terima kasih. Semoga segera terealisasi. Agar masyarakat bisa lebih mudah menggunakannya. Salam kiai fawaid",
+  "star": 1,
+  "gold": "neutral",
+  "ft": "positive",
+  "svm": "positive",
+  "zs": "positive"
+ },
+ {
+  "cat": "ft_salah",
+  "text": "Lemut",
+  "star": 1,
+  "gold": "negative",
+  "ft": "positive",
+  "svm": "positive",
+  "zs": "negative"
+ }
+]

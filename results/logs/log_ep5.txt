@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 47148.31it/s]
+ep5 rep0 fold0 f1=0.823 232s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 33256.30it/s]
+ep5 rep0 fold1 f1=0.815 231s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13279.66it/s]
+ep5 rep0 fold2 f1=0.823 243s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 23454.25it/s]
+ep5 rep0 fold3 f1=0.786 228s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 32673.08it/s]
+ep5 rep0 fold4 f1=0.834 230s

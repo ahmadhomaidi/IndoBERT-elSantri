@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 20868.22it/s]
+IndoBERT-SmSA-FT rep2 fold0 f1=0.767 151s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 24596.08it/s]
+IndoBERT-SmSA-FT rep2 fold1 f1=0.841 145s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 32545.36it/s]
+IndoBERT-SmSA-FT rep2 fold2 f1=0.856 149s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 24896.79it/s]
+IndoBERT-SmSA-FT rep2 fold3 f1=0.772 138s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 43625.10it/s]
+IndoBERT-SmSA-FT rep2 fold4 f1=0.814 139s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 22075.28it/s]
+IndoBERT-SmSA-FT rep3 fold0 f1=0.818 147s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 40926.99it/s]
+IndoBERT-SmSA-FT rep3 fold1 f1=0.784 142s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 14452.21it/s]
+IndoBERT-SmSA-FT rep3 fold2 f1=0.887 146s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 13237.48it/s]
+IndoBERT-SmSA-FT rep3 fold3 f1=0.828 142s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 24471.85it/s]
+IndoBERT-SmSA-FT rep3 fold4 f1=0.929 139s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 21189.21it/s]
+IndoBERT-SmSA-FT rep4 fold0 f1=0.854 143s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 23259.26it/s]
+IndoBERT-SmSA-FT rep4 fold1 f1=0.854 144s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 23689.97it/s]
+IndoBERT-SmSA-FT rep4 fold2 f1=0.906 143s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 25509.25it/s]
+IndoBERT-SmSA-FT rep4 fold3 f1=0.707 142s
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 25713.09it/s]
+IndoBERT-SmSA-FT rep4 fold4 f1=0.779 142s
